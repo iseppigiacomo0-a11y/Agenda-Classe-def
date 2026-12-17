@@ -5,8 +5,18 @@
 <title>Interrogazioni 4BS</title>
 <meta name="claude:search" content="Gestionale per la classe 4BS: orario settimanale, calendario lezioni fino al 6 giugno 2027, interrogazioni programmate collegate alle ore di lezione, estrazioni casuali degli studenti, notifiche e festività.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://hiidphevhrxmawfogtfz.supabase.co wss://hiidphevhrxmawfogtfz.supabase.co; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
 <style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('font/Inter-400.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('font/Inter-500.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('font/Inter-600.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url('font/Inter-700.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:800;font-display:swap;src:url('font/Inter-800.woff2') format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:600;font-display:swap;src:url('font/Manrope-600.woff2') format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url('font/Manrope-700.woff2') format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:800;font-display:swap;src:url('font/Manrope-800.woff2') format('woff2')}
 /* ============================================================
    Interrogazioni 4BS · design system v2 (solo grafica)
    ============================================================ */
@@ -267,7 +277,7 @@ body:has(.ov) nav.tabs{display:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
 /* ================= ICONE ================= */
-button[data-a="undo"]::before,button[data-a="theme"]::before,button[data-a="g-out"]::before,button[data-a="newnews"]::before,button[data-a="newissue"]::before,button[data-a="newon"]::before,button[data-a="savesess"]::before,button[data-a="savenews"]::before,button[data-a="saveissue"]::before,button[data-a="savecls"]::before,button[data-a="savecell"]::before,button[data-a="close"]::before,button[data-a="ics"]::before,button[data-a="draw1"]::before,button[data-a="askall"]::before,button[data-a="free"]::before,button[data-a="assign"]::before,button[data-a="edit"]::before,button[data-a="editnews"]::before,button[data-a="askdel"]::before,button[data-a="askdelnews"]::before,button[data-a="askdelissue"]::before,button[data-a="pinnews"]::before,button[data-a="supp"]::before,button[data-a="sendcmt"]::before,button[data-a="readall"]::before,button[data-a="today"]::before,button[data-a="calnow"]::before,button[data-a="copyodg"]::before,button[data-a="resetorario"]::before,button[data-a="g-push"]::before,button[data-a="g-inst"]::before,button[data-a="g-rpin"]::before,button[data-a="g-role"]::before,button[data-a="g-login"]::before,button[data-a="g-mk"]::before,button[data-a="g-new"]::before,button[data-a="g-code"]::before,button[data-a="cmt"]::before,button[data-a="odg"]::before,button[data-a="pick"]::before,#who::before{content:'';display:inline-block;width:1.15em;height:1.15em;margin-right:7px;vertical-align:-.22em;background:currentColor;-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat;flex:0 0 auto}
+button[data-a="undo"]::before,button[data-a="theme"]::before,button[data-a="g-out"]::before,button[data-a="newnews"]::before,button[data-a="newissue"]::before,button[data-a="newon"]::before,button[data-a="savesess"]::before,button[data-a="savenews"]::before,button[data-a="saveissue"]::before,button[data-a="savecls"]::before,button[data-a="savecell"]::before,button[data-a="close"]::before,button[data-a="ics"]::before,button[data-a="draw1"]::before,button[data-a="askall"]::before,button[data-a="free"]::before,button[data-a="assign"]::before,button[data-a="edit"]::before,button[data-a="editnews"]::before,button[data-a="askdel"]::before,button[data-a="askdelnews"]::before,button[data-a="askdelissue"]::before,button[data-a="pinnews"]::before,button[data-a="supp"]::before,button[data-a="sendcmt"]::before,button[data-a="readall"]::before,button[data-a="today"]::before,button[data-a="calnow"]::before,button[data-a="copyodg"]::before,button[data-a="resetorario"]::before,button[data-a="g-push"]::before,button[data-a="g-inst"]::before,button[data-a="g-rpin"]::before,button[data-a="g-role"]::before,button[data-a="g-login"]::before,button[data-a="g-code"]::before,button[data-a="cmt"]::before,button[data-a="odg"]::before,button[data-a="pick"]::before,#who::before{content:'';display:inline-block;width:1.15em;height:1.15em;margin-right:7px;vertical-align:-.22em;background:currentColor;-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat;flex:0 0 auto}
 button[data-a="undo"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 14 4 9l5-5'/%3E%3Cpath d='M4 9h10a6 6 0 0 1 0 12h-3'/%3E%3C/svg%3E")}
 button[data-a="theme"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E")}
 button[data-a="g-out"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9'/%3E%3C/svg%3E")}
@@ -303,8 +313,6 @@ button[data-a="g-inst"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3
 button[data-a="g-rpin"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='8' cy='15' r='4'/%3E%3Cpath d='M11 12l9-9M16 7l3 3'/%3E%3C/svg%3E")}
 button[data-a="g-role"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z'/%3E%3C/svg%3E")}
 button[data-a="g-login"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3'/%3E%3C/svg%3E")}
-button[data-a="g-mk"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
-button[data-a="g-new"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
 button[data-a="g-code"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E")}
 button[data-a="cmt"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z'/%3E%3C/svg%3E")}
 button[data-a="odg"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01'/%3E%3C/svg%3E")}
@@ -432,11 +440,10 @@ main{padding-left:max(var(--pad-x),env(safe-area-inset-left,0px));padding-right:
  #who::before{font-size:16px;width:20px;height:20px;margin:0;vertical-align:0}
 }
 </style>
-<meta name="theme-color" content="#0a4fc4"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Interrogazioni"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0a4fc4"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Interrogazioni"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><script src="vendor/supabase.js"></script>
 </head>
 <body>
-<header class="top"><div class="hd"><div class="brand"><div class="logo">4BS</div><div><h1>Classe 4BS · Interrogazioni</h1><p>Anno scolastico 2026/2027 · orario e prenotazioni fino al 6 giugno 2027</p></div></div><div class="hact"><button id="undo" class="tema" data-a="undo" title="Annulla ultima azione (Ctrl+Z)">Annulla ultima azione</button><button id="tm" class="tema" data-a="theme">Tema: automatico</button><span id="who" class="tema"></span><button class="tema" data-a="g-out">Esci</button></div></div></header>
+<header class="top"><div class="hd"><div class="brand"><div class="logo">4BS</div><div><h1>Classe 4BS · Interrogazioni</h1><p>Anno scolastico 2026/2027 · orario e prenotazioni fino al 6 giugno 2027</p></div></div><div class="hact"><button id="undo" class="tema" data-a="undo" title="Annulla ultima azione (Ctrl+Z)">Annulla ultima azione</button><button id="tm" class="tema" data-a="theme">Tema: automatico</button><span id="who" class="tema"></span><button class="tema" data-a="g-privacy">Privacy</button><button class="tema" data-a="g-out">Esci</button></div></div></header>
 <main><div id="app"></div></main>
 <script>
 const K='interr_rappresentanti_v1';
@@ -650,7 +657,8 @@ function vStat(){
 
 /* COMUNICAZIONI E QUESTIONI */
 const whoName=(id,snap)=>{const r=S.reps.find(x=>x.id===id);if(r)return r.name;const st=S.students.find(x=>x.id===id);return st?st.name:(snap||'Utente')};
-const authorLabel=q=>{if(!q.anon)return esc(whoName(q.by,q.byn));if(q.by===S.me)return 'Anonimo (tu)';return isRep()?'Anonimo · '+esc(whoName(q.by,q.byn)):'Anonimo'};
+let REVEALED={};/* cache solo in memoria, mai salvata o esportata: nome rivelato con rivela_autore() */
+const authorLabel=q=>{if(!q.anon)return esc(whoName(q.by,q.byn));if(q.by===S.me)return 'Anonimo (tu)';if(REVEALED[q.id])return 'Anonimo · '+esc(REVEALED[q.id]);return 'Anonimo'};
 function odgText(){const l=S.issues.filter(q=>q.status==='odg').sort((a,b)=>b.supp.length-a.supp.length||a.at-b.at);
   if(!l.length)return 'Nessuna questione in ordine del giorno.\nSegna una questione come “In ordine del giorno” dalla bacheca.';
   return 'Ordine del giorno · Classe '+S.cls+'\n\n'+l.map((q,i)=>(i+1)+'. '+q.title+' ('+q.cat+') · '+q.supp.length+' appoggi\n'+q.text+(q.comments.length?'\n   Commenti: '+q.comments.length:'')).join('\n\n')}
@@ -685,8 +693,8 @@ function vQue(){
   if(!S.issues.length)return head+`<div class="empty"><b>Nessuna questione</b>Hai un problema o un’idea per la classe? Scrivila qui: i compagni potranno appoggiarla e i rappresentanti la porteranno in consiglio.</div>`+shareCard();
   if(!l.length)return head+tools+`<div class="empty"><b>Nessuna questione in questo stato</b>Cambia filtro per vedere le altre.</div>`+shareCard();
   return head+tools+l.map((q,k)=>{const on=q.supp.includes(S.me),op=U.open===q.id;
-    const cm=op?`<div class="cms">${q.comments.map(c=>`<div class="cm ${c.rep?'rp':''}"><b>${esc(whoName(c.by,c.byn))}</b>${c.rep?' <span class="chip">Rappresentante</span>':''}<span class="mut">${fdt(c.at)}</span><p>${esc(c.text)}</p></div>`).join('')||'<p class="note">Ancora nessun commento.</p>'}<div class="cform"><input id="c-${q.id}" placeholder="Scrivi un commento…" maxlength="500" aria-label="Commento"><button class="btn sm" data-a="sendcmt" data-s="${q.id}">Invia</button></div></div>`:'';
-    return `<article class="issue" style="--i:${k}"><div class="sh"><div class="chips"><span class="${ST[q.status][1]}">${ST[q.status][0]}</span><span class="chip">${esc(q.cat)}</span></div><span class="mut" style="font-size:12px">${authorLabel(q)} · ${fdt(q.at)}</span></div><h3>${esc(q.title)}</h3><p class="txt">${esc(q.text)}</p><div class="acts"><button class="btn s sm supp ${on?'on':''}" data-a="supp" data-s="${q.id}" aria-pressed="${on}">${on?'Appoggiata':'Appoggio'} · ${q.supp.length}</button><button class="btn s sm" data-a="cmt" data-s="${q.id}">${op?'Nascondi commenti':'Commenti · '+q.comments.length}</button>${rep?`<select class="stsel" data-c="qst" data-s="${q.id}" aria-label="Stato">${Object.keys(ST).map(k2=>`<option value="${k2}" ${k2===q.status?'selected':''}>${ST[k2][0]}</option>`).join('')}</select>`:''}${(rep||q.by===S.me)?`<button class="btn d sm" data-a="askdelissue" data-s="${q.id}">Elimina</button>`:''}</div>${cm}</article>`}).join('')+shareCard();
+    const cm=op?`<div class="cms">${q.comments.map(c=>`<div class="cm ${c.rep?'rp':''}"><b>${esc(whoName(c.by,c.byn))}</b>${c.rep?' <span class="chip">Rappresentante</span>':''}<span class="mut">${fdt(c.at)}</span><p>${esc(c.text)}</p><button class="btn s sm" data-a="g-segnalac" data-s="${c.id}">Segnala</button></div>`).join('')||'<p class="note">Ancora nessun commento.</p>'}<div class="cform"><input id="c-${q.id}" placeholder="Scrivi un commento…" maxlength="500" aria-label="Commento"><button class="btn sm" data-a="sendcmt" data-s="${q.id}">Invia</button></div><p class="note" style="margin-top:4px">Non scrivere dati sensibili tuoi o di altri; evita i nomi di terzi.</p></div>`:'';
+    return `<article class="issue" style="--i:${k}"><div class="sh"><div class="chips"><span class="${ST[q.status][1]}">${ST[q.status][0]}</span><span class="chip">${esc(q.cat)}</span></div><span class="mut" style="font-size:12px">${authorLabel(q)} · ${fdt(q.at)}</span></div><h3>${esc(q.title)}</h3><p class="txt">${esc(q.text)}</p><div class="acts"><button class="btn s sm supp ${on?'on':''}" data-a="supp" data-s="${q.id}" aria-pressed="${on}">${on?'Appoggiata':'Appoggio'} · ${q.supp.length}</button><button class="btn s sm" data-a="cmt" data-s="${q.id}">${op?'Nascondi commenti':'Commenti · '+q.comments.length}</button>${rep?`<select class="stsel" data-c="qst" data-s="${q.id}" aria-label="Stato">${Object.keys(ST).map(k2=>`<option value="${k2}" ${k2===q.status?'selected':''}>${ST[k2][0]}</option>`).join('')}</select>`:''}${(rep&&q.anon&&q.by!==S.me&&!REVEALED[q.id])?`<button class="btn s sm" data-a="g-reveal" data-s="${q.id}">Mostra autore</button>`:''}<button class="btn s sm" data-a="g-segnalaq" data-s="${q.id}">Segnala</button>${(rep||q.by===S.me)?`<button class="btn d sm" data-a="askdelissue" data-s="${q.id}">Elimina</button>`:''}</div>${cm}</article>`}).join('')+shareCard();
 }
 
 /* CALENDARIO */
@@ -713,7 +721,7 @@ function vCls(){
   <label>I due rappresentanti di classe</label><div class="g2"><input id="f-r1" value="${esc(S.reps[0].name)}" aria-label="Rappresentante 1"><input id="f-r2" value="${esc(S.reps[1].name)}" aria-label="Rappresentante 2"></div>
   <label for="f-max">Numero massimo di studenti</label><input id="f-max" type="number" min="1" max="60" value="${S.maxSt}">
   <label for="f-st">Elenco alunni (uno per riga)</label><textarea id="f-st" rows="12">${esc(S.students.map(s=>s.name).join('\n'))}</textarea>
-  <div class="acts"><button class="btn" data-a="savecls">Salva classe</button></div></div><div class="card"><div class="kicker">Accesso dei compagni</div><p class="note" style="margin-top:0">Codice classe: <b>${esc(CODE||'…')}</b>. Chi dimentica il PIN: scegli il nome e azzeralo, lo reimposterà al prossimo accesso.</p><div class="acts" style="margin-top:8px"><select id="pr-s" style="width:auto">${S.students.map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join('')}</select><button class="btn s" data-a="g-rpin">Azzera PIN</button><button class="btn s" data-a="g-role">Rendi rappresentante</button></div></div>`;
+  <div class="acts"><button class="btn" data-a="savecls">Salva classe</button></div></div><div class="card"><div class="kicker">Accesso dei compagni</div><p class="note" style="margin-top:0">Codice classe: <b>${esc(CODE||'…')}</b>. Chi dimentica il PIN: scegli il nome e azzeralo, lo reimposterà al prossimo accesso.</p><div class="acts" style="margin-top:8px"><select id="pr-s" style="width:auto">${S.students.map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join('')}</select><button class="btn s" data-a="g-rpin">Azzera PIN</button><button class="btn s" data-a="g-role">Rendi rappresentante</button></div><div class="acts" style="margin-top:8px"><button class="btn s" data-a="g-initpins">Genera codici per chi non ha ancora un PIN</button></div></div>`;
 }
 
 /* NOTIFICHE */
@@ -773,11 +781,24 @@ function vModal(){
     <label for="i-title">Titolo</label><input id="i-title" maxlength="120" placeholder="In breve: qual è il problema?">
     <label for="i-text">Descrizione</label><textarea id="i-text" rows="6" maxlength="2000" placeholder="Spiega la situazione e, se vuoi, cosa proponi."></textarea>
     <label class="chk"><input id="i-anon" type="checkbox"> Pubblica in modo anonimo</label>
-    <p class="note" style="margin-top:6px">Gli altri studenti non vedranno il tuo nome; i rappresentanti sì, per poterti rispondere.</p>
+    <p class="note" style="margin-top:6px">Resti anonimo/a per i compagni, ma i rappresentanti possono vedere chi sei (con una richiesta motivata e registrata).</p>
+    <p class="note">Non scrivere dati sulla salute, religione, opinioni politiche o altri dati sensibili, tuoi o di altri; non fare nomi di terzi se non necessario.</p>
     <div class="acts"><button class="btn" data-a="saveissue">Pubblica</button><button class="btn s" data-a="close">Annulla</button></div>`}
   if(m.t==='odg'){
     h=`<h2>Ordine del giorno</h2><p class="mut" style="margin:0 0 10px">Le questioni segnate “In ordine del giorno”, dalla più appoggiata.</p><textarea id="odg-t" rows="12" readonly>${esc(odgText())}</textarea><div class="acts"><button class="btn" data-a="copyodg">Copia testo</button><button class="btn s" data-a="close">Chiudi</button></div>`}
   if(m.t==='ask')h=`<h2>${esc(m.title)}</h2><p class="mut">${esc(m.text)}</p><div class="acts"><button class="btn ${m.act==='del'?'d':''}" data-a="${m.act}" data-s="${m.s}">Conferma</button><button class="btn s" data-a="close">Annulla</button></div>`;
+  if(m.t==='initpins'){h=`<h2>Codici temporanei generati</h2><p class="note">Validi 7 giorni. Consegnali di persona, non per messaggio o email.</p><textarea rows="${Math.min(14,m.list.length+1)}" readonly>${esc(m.list.map(x=>x.nome+': '+x.pin).join('\n'))}</textarea><div class="acts"><button class="btn s" data-a="close">Chiudi</button></div>`}
+  if(m.t==='doc'){h=m.which==='cond'?`<h2>Condizioni d'uso</h2><p class="mut">App gestita dai rappresentanti di classe della 4BS, non dalla scuola. Uso volontario e gratuito. I contenuti pubblicati (questioni, commenti, comunicazioni) devono rispettare le persone della classe; i rappresentanti possono nascondere o rimuovere contenuti inappropriati. Non inserire dati sulla salute, l'orientamento, le opinioni politiche o religiose, tue o di altri, né il nome di terzi se non necessario.</p><div class="acts"><button class="btn s" data-a="close">Chiudi</button></div>`
+    :`<h2>Informativa privacy (sintesi)</h2><p class="mut">Titolare: i rappresentanti di classe della 4BS. Dati trattati: nome e cognome, orario scolastico, prenotazioni, comunicazioni, questioni e commenti, iscrizione alle notifiche. Base giuridica: il tuo consenso, revocabile in ogni momento dal menù Privacy. Le questioni anonime nascondono il tuo nome ai compagni; i rappresentanti possono vederlo solo con una richiesta motivata, registrata in un log. I dati vengono cancellati o resi anonimi a fine anno scolastico. Puoi chiedere in ogni momento una copia dei tuoi dati o l'eliminazione del tuo account dal menù Privacy.</p><div class="acts"><button class="btn s" data-a="close">Chiudi</button></div>`}
+  if(m.t==='reveal'){h=`<h2>Mostra autore</h2><p class="note">Il motivo verrà registrato in un log consultabile, e l'altro rappresentante ne sarà avvisato.</p><textarea id="rv-motivo" rows="3" maxlength="300" placeholder="Perché ti serve sapere chi è l'autore? (almeno 10 caratteri)"></textarea><div class="acts"><button class="btn" data-a="g-reveal2" data-s="${m.s}">Conferma</button><button class="btn s" data-a="close">Annulla</button></div>`}
+  if(m.t==='segnala'){h=`<h2>Segnala ai rappresentanti</h2><p class="note">La segnalazione sarà visibile solo ai rappresentanti.</p><textarea id="seg-motivo" rows="3" maxlength="300" placeholder="Qual è il problema? (almeno 3 caratteri)"></textarea><div class="acts"><button class="btn" data-a="g-segnala">Invia</button><button class="btn s" data-a="close">Annulla</button></div>`}
+  if(m.t==='privacy'){h=`<h2>Privacy e dati</h2><div class="acts" style="flex-direction:column;align-items:stretch">
+    <button class="btn s" data-a="g-doc" data-v="cond">Condizioni d'uso</button>
+    <button class="btn s" data-a="g-doc" data-v="priv">Informativa privacy</button>
+    <button class="btn s" data-a="g-export">Scarica i miei dati</button>
+    <button class="btn d" data-a="g-delacct">Revoca consenso / Elimina il mio account</button>
+    <button class="btn s" data-a="close">Chiudi</button></div>
+    <p class="note" style="margin-top:10px">Dati tecnici sul tuo dispositivo (non su di te): tema scelto, notifiche già lette, se hai installato l'app come applicazione — restano solo su questo dispositivo.</p>`}
   return `<div class="ov" data-a="ovl"><div class="md" role="dialog" aria-modal="true">${h}</div></div>`;
 }
 
@@ -1010,9 +1031,20 @@ async function refresh(force){
 function subscribe(){let t;const go=()=>{clearTimeout(t);t=setTimeout(()=>refresh(),400)};
   ['sessioni','posti_interr','comunicazioni','orario','notifiche','studenti'].forEach(x=>sb.channel('rt-'+x).on('postgres_changes',{event:'*',schema:'public',table:x},go).subscribe());
   setInterval(()=>refresh(),15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()})}
+const DOC_VER='1';
 async function enter(){
   const{data:id}=await sb.rpc('my_student');
   if(!id){G.loading=false;AUTH=false;render();return}
+  try{
+    const{data:pinst}=await sb.rpc('mio_stato_pin');
+    const row=Array.isArray(pinst)?pinst[0]:pinst;
+    if(row&&row.pin_temporaneo){G.loading=false;G.step='newpin';render();return}
+  }catch(e){}
+  try{
+    const{data:cons}=await sb.rpc('miei_consensi');
+    const has=t=>(cons||[]).some(c=>c.tipo===t&&!c.revocato_il&&c.versione===DOC_VER);
+    if(!has('condizioni')||!has('trattamento')){G.loading=false;G.step='consent';render();return}
+  }catch(e){}
   try{await hydrate(id)}catch(e){toast(e.message||'Errore di caricamento');return}
   {const hh=location.hash.slice(1);if(['ora','int','cal','com','que','cls','stat','not'].includes(hh)){U.tab=hh;markSeen(hh)}}
   G.loading=false;const first=!AUTH;AUTH=true;render();if(first)subscribe();
@@ -1024,22 +1056,48 @@ async function boot(){
 }
 function renderGate(){
   if(G.loading){document.getElementById('app').innerHTML='<div style="display:grid;place-items:center;min-height:55vh"><div class="spin" role="status" aria-label="Caricamento"></div></div>';return}
-  const x=G.step==='code'?`<h2>Interrogazioni di classe</h2><p class="note">Inserisci il codice che ti hanno dato i rappresentanti.</p><input id="g-code" placeholder="Codice classe" maxlength="12" autocapitalize="characters" value="${esc(G.code)}"><div class="acts"><button class="btn" data-a="g-code">Continua</button><button class="btn s" data-a="g-new">Crea una classe</button></div>`
-   :G.step==='name'?`<h2>Chi sei?</h2><select id="g-who">${G.names.map(n=>`<option value="${n.id}">${esc(n.nome)}${n.ruolo==='rappresentante'?' (rappresentante)':''}</option>`).join('')}</select><input id="g-pin" type="password" inputmode="numeric" placeholder="PIN (4-12 caratteri)" maxlength="12"><p class="note">Se è la prima volta, il PIN che scrivi diventa il tuo. Non condividerlo.</p><div class="acts"><button class="btn" data-a="g-login">Entra</button><button class="btn s" data-a="g-back">Indietro</button></div>`
-   :`<h2>Nuova classe</h2><input id="g-cn" placeholder="Classe (es. 4BS)" maxlength="30"><input id="g-ca" placeholder="Anno scolastico (2026/2027)" maxlength="20" value="2026/2027"><input id="g-cr" placeholder="Il tuo nome" maxlength="60"><input id="g-cp" type="password" inputmode="numeric" placeholder="Il tuo PIN (4-12 caratteri)" maxlength="12"><div class="acts"><button class="btn" data-a="g-mk">Crea</button><button class="btn s" data-a="g-back">Indietro</button></div>`;
+  const x=G.step==='code'?`<h2>Interrogazioni di classe</h2><p class="note">Inserisci il codice che ti hanno dato i rappresentanti.</p><input id="g-code" placeholder="Codice classe" maxlength="12" autocapitalize="characters" value="${esc(G.code)}"><div class="acts"><button class="btn" data-a="g-code">Continua</button></div>`
+   :G.step==='name'?`<h2>Chi sei?</h2><select id="g-who">${G.names.map(n=>`<option value="${esc(n.id)}">${esc(n.nome)}${n.ruolo==='rappresentante'?' (rappresentante)':''}</option>`).join('')}</select><input id="g-pin" type="password" inputmode="numeric" placeholder="PIN" maxlength="12"><p class="note">Se non hai ancora un PIN, chiedi al rappresentante il codice temporaneo e scrivilo qui.</p><div class="acts"><button class="btn" data-a="g-login">Entra</button><button class="btn s" data-a="g-back">Indietro</button></div>`
+   :G.step==='newpin'?`<h2>Imposta il tuo PIN</h2><p class="note">Hai effettuato l'accesso con un codice temporaneo. Scegli ora un PIN personale di almeno 6 caratteri, da non condividere con nessuno.</p><input id="g-np1" type="password" inputmode="numeric" placeholder="Nuovo PIN (min. 6 caratteri)" maxlength="12"><input id="g-np2" type="password" inputmode="numeric" placeholder="Ripeti il nuovo PIN" maxlength="12"><div class="acts"><button class="btn" data-a="g-newpin">Conferma</button></div>`
+   :G.step==='consent'?`<h2>Prima di continuare</h2><p class="note">L'app è gestita dai rappresentanti di classe, non dalla scuola. Serve a organizzare interrogazioni, comunicazioni e questioni della 4BS. L'uso è volontario: chi non la usa segue comunque le interrogazioni e le comunicazioni nei modi consueti.</p>
+    <label class="chk"><input id="c-cond" type="checkbox"> Ho letto le <a href="#" data-a="g-doc" data-v="cond">Condizioni d'uso</a></label>
+    <label class="chk"><input id="c-tratt" type="checkbox"> Acconsento al trattamento dei miei dati (nome, prenotazioni, questioni, commenti) per il funzionamento dell'app, come descritto nell'<a href="#" data-a="g-doc" data-v="priv">informativa privacy</a></label>
+    <p class="note">Puoi revocare questo consenso in qualsiasi momento dal menù "Privacy", eliminando il tuo account: i tuoi contenuti verranno anonimizzati o rimossi.</p>
+    <label class="chk"><input id="c-eta" type="checkbox"> Dichiaro di avere almeno 14 anni (sotto i 14 anni serve il consenso di un genitore: parlane con un rappresentante prima di continuare)</label>
+    <div class="acts"><button class="btn" data-a="g-consent">Continua</button></div>`
+   :'';
   document.getElementById('app').innerHTML=`<div style="max-width:440px;margin:6vh auto;padding:0 16px"><div class="card" style="display:grid;gap:10px">${x}</div></div>${U.toast?`<div class="toast" role="status">${esc(U.toast)}</div>`:''}`;
 }
 document.addEventListener('click',async e=>{
   const b=e.target.closest('[data-a^="g-"]');if(!b)return;e.preventDefault();const a=b.dataset.a,v=id=>(document.getElementById(id)||{}).value||'';
   const rp=async(f,args)=>{const r=await sb.rpc(f,args);if(r.error){toast(r.error.message);return null}return r};
   if(a==='g-back'){G.step='code';render()}
-  else if(a==='g-new'){G.step='new';render()}
+  else if(a==='g-doc'){U.modal={t:'doc',which:b.dataset.v};render()}
   else if(a==='g-code'){G.code=v('g-code').trim().toUpperCase();const r=await rp('elenco_classe',{p_codice:G.code});if(!r)return;if(!r.data.length)return toast('Codice non valido');G.names=r.data;G.step='name';render()}
-  else if(a==='g-login'){const r=await rp('accedi',{p_codice:G.code,p_studente:v('g-who'),p_pin:v('g-pin')});if(!r)return;const m={codice_errato:'Codice errato',pin_errato:'PIN errato',bloccato:'Troppi tentativi: riprova tra 10 minuti',pin_formato:'Il PIN deve avere 4-12 caratteri',studente_errato:'Studente non trovato'};if(r.data!=='ok')return toast(m[r.data]||'Errore');await enter()}
-  else if(a==='g-mk'){const r=await rp('crea_classe',{p_nome:v('g-cn'),p_anno:v('g-ca'),p_nome_rep:v('g-cr'),p_pin:v('g-cp')});if(!r)return;CODE=r.data;await enter()}
-  else if(a==='g-out'){await sb.auth.signOut();location.reload()}
-  else if(a==='g-rpin'){if(!v('pr-s'))return;const r=await rp('reset_pin',{p_studente:v('pr-s')});if(r)toast('PIN azzerato: lo reimposterà al prossimo accesso.')}
+  else if(a==='g-login'){const r=await rp('accedi',{p_codice:G.code,p_studente:v('g-who'),p_pin:v('g-pin')});if(!r)return;
+    const m={errore_accesso:'Codice o studente non valido',pin_errato:'PIN errato',bloccato:'Troppi tentativi: riprova più tardi',pin_non_attivo:'Non hai ancora un PIN: chiedi il codice temporaneo al rappresentante',pin_scaduto:'Il codice temporaneo è scaduto: chiedine uno nuovo al rappresentante'};
+    if(r.data!=='ok')return toast(m[r.data]||'Errore');await enter()}
+  else if(a==='g-newpin'){const p1=v('g-np1'),p2=v('g-np2');if(p1.length<6)return toast('Il PIN deve avere almeno 6 caratteri.');if(p1!==p2)return toast('I due PIN non coincidono.');const r=await rp('imposta_pin',{p_nuovo:p1});if(!r)return;toast('PIN impostato.');await enter()}
+  else if(a==='g-consent'){if(!v('c-cond')||!document.getElementById('c-cond').checked||!document.getElementById('c-tratt').checked)return toast('Devi spuntare entrambe le caselle per continuare.');
+    if(!document.getElementById('c-eta').checked)return toast('Conferma la dichiarazione di età per continuare.');
+    const r1=await rp('registra_consenso',{p_tipo:'condizioni',p_versione:DOC_VER});if(!r1)return;
+    const r2=await rp('registra_consenso',{p_tipo:'trattamento',p_versione:DOC_VER});if(!r2)return;
+    toast('Consenso registrato.');await enter()}
+  else if(a==='g-out'){try{const reg=await navigator.serviceWorker.getRegistration();const sub=reg&&await reg.pushManager.getSubscription();if(sub){await sb.from('push_subscriptions').delete().eq('endpoint',sub.endpoint);await sub.unsubscribe()}}catch(e){}
+    try{localStorage.removeItem('interr_seen')}catch(e){}
+    await sb.auth.signOut();location.reload()}
+  else if(a==='g-rpin'){if(!v('pr-s'))return;const r=await rp('reset_pin',{p_studente:v('pr-s')});if(r)toast('Codice temporaneo generato: '+r.data+'. Consegnalo di persona allo studente.')}
   else if(a==='g-role'){if(!v('pr-s'))return;const r=await rp('imposta_ruolo',{p_studente:v('pr-s'),p_rappresentante:true});if(r){await refresh(true);toast('Nuovo rappresentante impostato.')}}
+  else if(a==='g-initpins'){const r=await rp('genera_pin_iniziali',{});if(!r)return;if(!r.data||!r.data.length)return toast('Tutti gli studenti hanno già un PIN attivo.');U.modal={t:'initpins',list:r.data};render()}
+  else if(a==='g-privacy'){U.modal={t:'privacy'};render()}
+  else if(a==='g-reveal'){U.modal={t:'reveal',s:b.dataset.s};render()}
+  else if(a==='g-reveal2'){const motivo=document.getElementById('rv-motivo').value;if(motivo.trim().length<10)return toast('Spiega il motivo in almeno 10 caratteri.');const r=await rp('rivela_autore',{p_questione:b.dataset.s,p_motivo:motivo});if(!r)return;REVEALED[b.dataset.s]=(r.data&&r.data.nome)||'?';U.modal=null;render()}
+  else if(a==='g-segnalaq'){U.modal={t:'segnala',rtipo:'questione',rid:b.dataset.s};render()}
+  else if(a==='g-segnalac'){U.modal={t:'segnala',rtipo:'commento',rid:b.dataset.s};render()}
+  else if(a==='g-export'){const r=await rp('esporta_miei_dati',{});if(!r)return;const bl=new Blob([JSON.stringify(r.data,null,1)],{type:'application/json'}),u=URL.createObjectURL(bl),el=document.createElement('a');el.href=u;el.download='i-miei-dati.json';el.click();URL.revokeObjectURL(u)}
+  else if(a==='g-delacct'){U.modal={t:'ask',title:'Eliminare il tuo account?',text:'Il tuo nome verrà sostituito con "Ex studente" e il tuo PIN disattivato. Non è reversibile. Vuoi continuare?',act:'g-delacct2'};render()}
+  else if(a==='g-delacct2'){const r=await rp('elimina_mio_account',{p_cancella_contenuti:false});if(!r)return;await sb.auth.signOut();location.reload()}
+  else if(a==='g-segnala'){if(!U.modal||!U.modal.rid)return;const motivo=v('seg-motivo');if(motivo.trim().length<3)return toast('Spiega brevemente il motivo (almeno 3 caratteri).');const r=await rp('segnala',{p_tipo:U.modal.rtipo,p_oggetto:U.modal.rid,p_motivo:motivo});if(!r)return;toast('Segnalazione inviata ai rappresentanti.');U.modal=null;render()}
 });
 
 function tabLabel(t){const i=t[1].indexOf('<span'),b=i<0?t[1]:t[1].slice(0,i),c=i<0?'':t[1].slice(i),sh={Interrogazioni:'Interr.',Calendario:'Calend.',Comunicazioni:'Comun.',Questioni:'Quest.',Statistiche:'Stat.',Notifiche:'Notif.'}[b]||b;return`<span class="ti ti-${t[0]}" aria-hidden="true"></span><span class="lg">${b}</span><span class="tsh">${sh}</span>${c}`}
@@ -1059,7 +1117,7 @@ async function savePush(ask){
     const sub=(await reg.pushManager.getSubscription())||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8(VAPID)});
     const j=sub.toJSON();await sb.from('push_subscriptions').delete().eq('endpoint',j.endpoint);
     const r=await sb.from('push_subscriptions').insert({endpoint:j.endpoint,p256dh:j.keys.p256dh,auth:j.keys.auth});
-    if(r.error)throw r.error;if(ask){toast('Notifiche attivate! Ti mando una prova.');sb.rpc('notifica_prova')}pwaBar();
+    if(r.error)throw r.error;if(ask){sb.rpc('registra_consenso',{p_tipo:'push',p_versione:DOC_VER});toast('Notifiche attivate! Ti mando una prova.');sb.rpc('notifica_prova')}pwaBar();
   }catch(e){if(ask)toast('Non sono riuscito ad attivare le notifiche: '+(e.message||e))}
 }
 function pwaBar(){
