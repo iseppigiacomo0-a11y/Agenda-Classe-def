@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Privacy — Interrogazioni 4BS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'none'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<style>
+@font-face{font-family:'Inter';font-weight:400;src:url('font/Inter-400.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;src:url('font/Inter-700.woff2') format('woff2')}
+@font-face{font-family:'Manrope';font-weight:700;src:url('font/Manrope-700.woff2') format('woff2')}
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#555;--line:#ddd;--acc:#2a5fd0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15161a;--fg:#eee;--mut:#aaa;--line:#333;--acc:#7aa2ff}}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--fg);max-width:720px;margin:0 auto;padding:24px 18px 60px;line-height:1.55}
+h1{font-family:'Manrope',system-ui,sans-serif;font-size:1.5rem}
+h2{font-family:'Manrope',system-ui,sans-serif;font-size:1.15rem;margin-top:2em;border-top:1px solid var(--line);padding-top:1em}
+.mut{color:var(--mut)}
+.box{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:1em 0;background:color-mix(in srgb, var(--acc) 6%, transparent)}
+a{color:var(--acc)}
+.todo{color:#b00020;font-weight:600}
+table{border-collapse:collapse;width:100%;margin:1em 0}
+td,th{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;font-size:.95em}
+</style>
+</head>
+<body>
+<p class="box"><strong>Questa è una BOZZA</strong>, non ancora in vigore. Prima di pubblicarla deve essere riletta e approvata da un adulto (un docente referente o il referente privacy della scuola, se disponibile), che deve anche compilare le parti segnate <span class="todo">[così]</span>.</p>
+
+<h1>Informativa sulla privacy</h1>
+<p class="mut">Ultimo aggiornamento: <span class="todo">[DATA]</span> — versione 1</p>
+
+<p>Questa pagina spiega in modo semplice quali dati raccoglie l'app "Interrogazioni 4BS" e perché, come richiede il Regolamento europeo sulla protezione dei dati (GDPR, Regolamento UE 2016/679). Se qualcosa non ti è chiaro, scrivi a <span class="todo">[EMAIL_CONTATTO]</span>.</p>
+
+<h2>1. Chi tratta i tuoi dati (titolare)</h2>
+<p>Il titolare del trattamento è <span class="todo">[TITOLARE]</span>, contattabile a <span class="todo">[EMAIL_CONTATTO]</span>. Non è stato nominato un Responsabile della Protezione dei Dati (DPO): la legge non lo richiede per un servizio di queste dimensioni.</p>
+<p class="mut">Chi è il titolare è ancora da decidere con un adulto — vedi la nota a fondo pagina.</p>
+
+<h2>2. Perché raccogliamo i tuoi dati e su quale base</h2>
+<p>Raccogliamo i tuoi dati per farti usare l'app: vedere l'orario, prenotare un'interrogazione, leggere le comunicazioni, scrivere o leggere questioni e commenti, ricevere notifiche. La base giuridica è <strong>il tuo consenso</strong>, che dai al primo accesso e che puoi togliere quando vuoi (vedi il punto 8). Non usiamo i tuoi dati per nessun altro scopo, non li vendiamo, non li usiamo per farti pubblicità.</p>
+<p class="mut">Nota per l'adulto che revisiona: il consenso è la base più semplice da spiegare, ma non l'unica possibile; se l'istituto scolastico preferisce inquadrare il servizio diversamente, questa sezione va riscritta di conseguenza.</p>
+
+<h2>3. Quali dati raccogliamo</h2>
+<table>
+<tr><th>Dato</th><th>Perché</th></tr>
+<tr><td>Nome e cognome</td><td>Per sapere chi sei nelle prenotazioni, nelle comunicazioni e (se scegli di non restare anonimo/a) nelle questioni</td></tr>
+<tr><td>Orario scolastico</td><td>Informazione già pubblica, serve a collegare le interrogazioni alle lezioni</td></tr>
+<tr><td>Prenotazioni, comunicazioni, questioni, commenti, "appoggi"</td><td>Sono il contenuto stesso dell'app</td></tr>
+<tr><td>Iscrizione alle notifiche push</td><td>Solo se la attivi tu, separatamente (vedi punto 7)</td></tr>
+<tr><td>Un identificativo anonimo dell'account (generato da Supabase)</td><td>Tecnicamente necessario per sapere "chi sei" senza email o password</td></tr>
+<tr><td>Il tuo PIN, mai in chiaro: solo un'impronta crittografica (hash) irreversibile</td><td>Per proteggere il tuo accesso; nemmeno chi amministra l'app può leggere il tuo PIN</td></tr>
+<tr><td>Numero di tentativi di accesso falliti</td><td>Per bloccare temporaneamente chi prova a indovinare un PIN</td></tr>
+<tr><td>Registro di chi ha visto l'autore di una questione anonima, quando e perché</td><td>Per garantire che l'anonimato venga rispettato (vedi punto 6)</td></tr>
+<tr><td>Indirizzo IP</td><td>Non raccolto da noi, ma inevitabilmente visto dai fornitori tecnici (GitHub, Supabase) nei loro log tecnici — vedi punto 4</td></tr>
+</table>
+<p>Non chiediamo né vogliamo altri dati: niente indirizzo di casa, niente numero di telefono, niente dati sulla salute, l'origine, le opinioni politiche o religiose, l'orientamento sessuale.</p>
+<p>I nomi degli studenti sono stati inseriti nel sistema dai rappresentanti di classe, non da te: se non sei ancora stato informato quando il tuo nome è stato aggiunto, questa informativa vale anche come comunicazione di quell'operazione (art. 14 GDPR).</p>
+
+<h2>4. Chi vede i tuoi dati</h2>
+<p>I tuoi dati sono trattati da questi fornitori tecnici, scelti perché necessari a far funzionare l'app, mai per scopi commerciali:</p>
+<ul>
+<li><strong>Supabase</strong> (database e accessi): conserva i dati del progetto nel proprio server in Unione Europea (regione eu-central-1, Germania — verificato <span class="todo">[DATA]</span>). Supabase è una società extra-UE e per l'assistenza tecnica può accedere ai dati anche da fuori Europa: questi trasferimenti sono protetti dalle Clausole Contrattuali Standard approvate dalla Commissione Europea (verificato su supabase.com/legal/dpa, <span class="todo">[DATA]</span>).</li>
+<li><strong>GitHub Pages</strong> (il sito stesso): di proprietà di Microsoft, società statunitense; vede l'indirizzo IP di chi visita il sito nei suoi log tecnici. I trasferimenti verso gli Stati Uniti sono coperti dal Quadro UE-USA per la protezione dei dati (Data Privacy Framework), una decisione di adeguatezza della Commissione Europea confermata dal Tribunale dell'Unione Europea il 3 settembre 2025 (causa T-553/23) — verificato <span class="todo">[DATA]</span>. È un quadro giuridico oggetto di ricorsi in corso: se dovesse cambiare, aggiorneremo questa informativa.</li>
+<li><strong>Servizi di notifica push del tuo browser</strong> (Google per Chrome/Android, Apple per Safari, Mozilla per Firefox, Microsoft per Edge): ricevono solo i dati tecnici necessari a recapitare una notifica (un indirizzo di sottoscrizione), mai il contenuto completo; coinvolti solo se attivi le notifiche.</li>
+</ul>
+<p>Nessun altro fornitore riceve i tuoi dati. Non vendiamo e non condividiamo i tuoi dati con nessun altro soggetto.</p>
+
+<h2>5. Per quanto tempo conserviamo i tuoi dati</h2>
+<table>
+<tr><th>Dato</th><th>Durata</th></tr>
+<tr><td>Contenuti dell'app (prenotazioni, comunicazioni, questioni, commenti, nome)</td><td>Fino alla fine dell'anno scolastico più un margine (oggi impostato al <span class="todo">[DATA — verificare contro il calendario scolastico regionale]</span>), poi cancellati o resi anonimi automaticamente</td></tr>
+<tr><td>Registro delle operazioni sensibili (chi ha visto un autore anonimo, chi ha cambiato un ruolo o un PIN altrui)</td><td>12 mesi</td></tr>
+<tr><td>Prova dei consensi dati o revocati</td><td>12 mesi dopo la revoca, per poterne dare prova se richiesto</td></tr>
+<tr><td>Iscrizioni alle notifiche non più valide</td><td>Rimosse quando il browser le dichiara scadute, o cancellate con l'eliminazione dell'account</td></tr>
+<tr><td>Copie di sicurezza (backup)</td><td>I dati cancellati restano nei backup solo fino alla scadenza naturale di quel backup</td></tr>
+</table>
+
+<h2>6. Come funziona l'anonimato nelle "questioni"</h2>
+<p>Quando scrivi una questione e scegli "anonimo", il tuo nome è nascosto ai tuoi compagni: nessuno studente può vederlo, nemmeno guardando il codice del sito. Solo i due rappresentanti di classe possono chiedere di vedere chi sei, ma solo per gestire la questione, e solo spiegando perché: ogni volta che lo fanno, viene registrato chi ha guardato, quando e per quale motivo, in un registro che resta a disposizione per eventuali controlli. L'informazione non può essere usata per altri scopi.</p>
+
+<h2>7. Notifiche push</h2>
+<p>Le notifiche sono facoltative e separate da tutto il resto: l'app funziona anche se non le attivi. Puoi attivarle e disattivarle quando vuoi dalle impostazioni del tuo dispositivo o del browser.</p>
+
+<h2>8. I tuoi diritti</h2>
+<p>Hai sempre diritto a: vedere quali dati abbiamo su di te (accesso), farli correggere se sbagliati (rettifica), farli cancellare (cancellazione), farne limitare l'uso (limitazione), opporti al trattamento (opposizione), riceverli in un formato leggibile da computer per portarli altrove (portabilità). Puoi anche revocare il consenso in ogni momento, senza che questo cambi la legittimità di ciò che è stato fatto prima della revoca.</p>
+<p><strong>Come esercitare questi diritti:</strong> dal menù "Privacy" dell'app puoi scaricare i tuoi dati o eliminare il tuo account in autonomia, in qualunque momento, con la stessa facilità con cui hai dato il consenso. Per qualunque altra richiesta (rettifica di un dato sbagliato, limitazione, opposizione) scrivi a <span class="todo">[EMAIL_CONTATTO]</span>: verificheremo che sia davvero tu tramite il tuo accesso all'app (bastano codice classe e PIN) e ti risponderemo entro un mese, prorogabile di altri due mesi nei casi più complessi, spiegandoti perché. Questo servizio è gratuito. Se rifiutiamo una richiesta, te ne spiegheremo il motivo e ti ricorderemo che puoi presentare reclamo al Garante per la protezione dei dati personali (www.garanteprivacy.it).</p>
+
+<h2>9. Cosa succede se non dai il consenso</h2>
+<p>Se non dai il consenso, o se lo revochi, non puoi usare l'app: i dati che raccoglie sono quelli minimi necessari al suo funzionamento. Le interrogazioni, le comunicazioni ufficiali e la vita scolastica continuano comunque nei modi consueti, indipendentemente dall'app.</p>
+
+<h2>10. Nessuna decisione automatica</h2>
+<p>L'app non fa profilazione e non prende decisioni automatiche che ti riguardano. L'eventuale estrazione a sorte di uno studente per l'interrogazione è un sorteggio casuale, non una valutazione delle tue caratteristiche.</p>
+
+<h2>11. Minori e consenso</h2>
+<p>In Italia il consenso di un minore ai servizi della società dell'informazione è valido dai 14 anni compiuti (art. 2-quinquies del Codice Privacy — verificato sul sito del Garante, <span class="todo">[DATA]</span>). Se hai meno di 14 anni, serve anche il consenso di un genitore o tutore: parlane con un rappresentante di classe prima di usare l'app, che vi indicherà come darlo.</p>
+
+<h2>12. Dati sul tuo dispositivo</h2>
+<p>Il tuo browser conserva sul tuo dispositivo, non sui nostri server: il tema scelto (chiaro/scuro), quali notifiche hai già letto, se hai installato l'app come applicazione. Sono dati tecnici che restano solo lì e si cancellano se cancelli i dati del sito dal browser.</p>
+
+<hr>
+<p class="mut">Nota per chi revisiona questa bozza: il titolare del trattamento non è stato ancora scelto. Due opzioni ragionevoli: (a) un adulto o la scuola come titolare — più solido perché chi decide ha responsabilità e capacità legale piena, ma la scuola potrebbe non voler assumere questo ruolo per un servizio che non è suo; (b) i due rappresentanti di classe come contitolari ai sensi dell'art. 26 GDPR, con un accordo scritto che stabilisca chi fa cosa — più semplice da attivare ma espone due minorenni a responsabilità che normalmente spettano a un adulto. Se nessuna delle due è praticabile, l'alternativa è chiudere il servizio. Questa scelta spetta a un adulto, non a questo documento.</p>
+</body>
+</html>
